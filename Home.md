@@ -1,1 +1,1 @@
-Welcome to the PBI-Khoros-Analytics wiki!
+# Power BI-Khoros Community Analytics !
