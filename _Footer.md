@@ -1,1 +1,1 @@
-Please reach out to us at PowerBI@italentdigital.com, if you have any questions or comments.
+Contact us at PowerBI@italentdigital.com, if you have any questions or comments.
