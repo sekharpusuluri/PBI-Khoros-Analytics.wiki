@@ -11,11 +11,14 @@ Connecting and exploring your Khoros community data is straightforward. Click on
 
 ## Power BI-Khoros Community Analytics includes below reports
 ### Summary
-The summary page will give community level details like total users, new registrations (last 30 days), total boards and categories in the community.
+Summary page will give community level details like total users, new registrations (last 30 days), total boards and categories in the community.
 
 ### Content
+Content page will give total number of topics, replies, solutions and likes for last 30 days of data.
 
 ### Users
+Users page give insights about the user activities and their contribution to the community.
+
 
 ## Conclusion
 iTalent Digital BI practice can build data visualization platforms using any architecture and any leading reporting tools so you can tell your story with captivating dashboards and easy-to-read charts. Please check our [BI_Analytics](https://www.italentdigital.com/bi_analytics) page for more details.
