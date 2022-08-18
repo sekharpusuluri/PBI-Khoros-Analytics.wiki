@@ -1,4 +1,4 @@
-# Welcome to Power BI-Khoros Community Analytics installation and helpful instructions!
+# Power BI-Khoros Community Analytics installation instructions!
 
 Power BI-Khoros Community Analytics app is a Power BI solution that can be used by any Khoros Community to quickly analyze and see the community insights in Power BI with their existing community database.
 
