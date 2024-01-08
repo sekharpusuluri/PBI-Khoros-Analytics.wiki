@@ -7,7 +7,7 @@ Power BI-Khoros Community Analytics contains a pre-designed Power BI reporting s
 After publishing the app, you can view, change visualizations, export summarized data, and externally connect to this report dataset for further analysis and insights.
 
 ## Connect your data
-Connecting and exploring your Khoros community data is straightforward. Click on "Connect your data" from the app, and provide your Khoros community database details to connect to your data. Also, you can connect to additional data sources if you have any for other analytics and insights.
+Connecting and exploring your Khoros community data is straightforward. Click on "Connect your data" from the app, and provide your Khoros community Azure SQL database connection details to connect to your data. Also, you can connect to additional data sources if you have any for other analytics and insights.
 
 ## Power BI-Khoros Community Analytics includes below reports
 ### Summary
