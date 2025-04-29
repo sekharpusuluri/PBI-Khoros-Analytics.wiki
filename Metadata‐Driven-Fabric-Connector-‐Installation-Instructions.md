@@ -15,11 +15,11 @@ Metadata-Driven Fabric Connector Includes the Following Sample Reports
 # 1. Community Overview
 Provides a high-level view of the Khoros Community, including:
 
-Total number of users
+> * Total number of users
 
-Total boards and categories
+> * Total boards and categories
 
-Community sentiment and spam %
+> * Community sentiment and spam %
 
 # 2. Member Details
 Tracks user activity and contribution, highlighting:
