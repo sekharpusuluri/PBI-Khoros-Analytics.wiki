@@ -1,4 +1,4 @@
-Metadata-Driven Fabric Connector is a Power BI solution designed for organizations leveraging Microsoft Fabric to quickly integrate, transform, and analyze data from Khoro's Community, Salesforce, and other key data sources.
+Metadata-Driven Microsoft Fabric and Khoro's Connector is a Power BI solution designed for organizations leveraging Microsoft Fabric to quickly integrate, transform, and analyze data from Khoro's Community, Salesforce, and other key data sources.
 
 This application provides a pre-designed Power BI reporting solution based on a Community Data, delivering immediate insights across your community engagement, CRM activities, and operational metrics. Upon installation, the reports will be deployed directly into your Power BI Service workspace.
 
@@ -16,7 +16,7 @@ The metadata-driven framework allows you to add new data sources easily without 
 Through the metadata interface, users can configure extraction rules, transformation settings, and data mapping for new sources dynamically.
 
 Metadata-Driven Fabric Connector Includes the Following Sample Reports
-1. Community Summary
+# 1. Community Summary
 Provides a high-level view of the Khoros Community, including:
 
 Total number of users
@@ -27,7 +27,7 @@ Total boards and categories
 
 Top-level community health metrics
 
-2. Content Insights
+# 2. Content Insights
 Offers detailed analytics on community interactions such as:
 
 Total topics created
@@ -38,7 +38,7 @@ Solutions accepted
 
 Likes received over the last 30 days
 
-3. User Engagement
+# 3. User Engagement
 Tracks user activity and contribution, highlighting:
 
 Most active users
@@ -47,14 +47,9 @@ New contributors
 
 Engagement rates and activity trends
 
-4. Salesforce Sales Metrics (Optional)
+# 4. Salesforce Sales Metrics
 If integrated, provides Salesforce CRM insights including:
 
-Sales pipeline status
-
-Lead conversion metrics
-
-Account activity summaries
 
 ### Conclusion
 The Metadata-Driven Fabric Connector enables organizations to fully leverage the capabilities of Microsoft Fabric, providing a unified data and reporting platform that bridges Khoros, Salesforce, and other key data sources.
