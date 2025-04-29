@@ -15,11 +15,11 @@ Metadata-Driven Fabric Connector Includes the Following Sample Reports
 # 1. Community Overview
 Provides a high-level view of the Khoros Community, including:
 
-> * Total number of users
+* Total number of users
 
-> * Total boards and categories
+* Total boards and categories
 
-> * Community sentiment and spam %
+* Community sentiment and spam %
 
 # 2. Member Details
 Tracks user activity and contribution, highlighting:
@@ -49,8 +49,8 @@ Provides customer level journey from the registration to till dates also if inte
 
 
 ### Conclusion
-The Metadata-Driven Fabric Connector enables organizations to fully leverage the capabilities of Microsoft Fabric, providing a unified data and reporting platform that bridges Khoros, Salesforce, and other key data sources.
+The Metadata-Driven Microsoft Fabric and Khoro's Connector enables organizations to fully leverage the capabilities of Microsoft Fabric, providing a unified data and reporting platform that bridges Khoro's, Salesforce, and other key data sources.
 
 Our solution is scalable, flexible, and future-proof, allowing teams to unlock powerful business insights rapidly without complex development cycles.
 
-For customizations, enhancements, or building end-to-end enterprise-grade analytics platforms using Microsoft Fabric and other leading technologies, please visit our BI_Analytics page or contact our BI & Data Engineering practice for more information.
+For customizations, enhancements, or building end-to-end enterprise-grade analytics platforms using Microsoft Fabric and other leading technologies, please visit our [BI and data analytics](https://www.itdtech.com/data-analytics-consulting) or contact our BI & Data Engineering practice for more information.
