@@ -24,28 +24,28 @@ Community sentiment and spam %
 # 2. Member Details
 Tracks user activity and contribution, highlighting:
 
-Most active users
+* Most active users
 
-Top contributors
+* Top contributors
 
-Active Users (MAU, WAU, DAU) and activity trends
+* Active Users (MAU, WAU, DAU) and activity trends
 
 # 3. Content Details
 Offers detailed analytics on community interactions such as:
 
-Total threads, replies
+* Total threads, replies
 
-Initial response and solution rate
+* Initial response and solution rate
 
-Engagement %
+* Engagement %
 
-Kudos received
+* Kudos received
 
 # 4. Customer Journey
 Provides customer level journey from the registration to till dates also if integrated, provides Salesforce CRM insights including:
-Customer Account Name
-Total orders
-Order amount
+* Customer Account Name
+* Total orders
+* Order amount
 
 
 ### Conclusion
