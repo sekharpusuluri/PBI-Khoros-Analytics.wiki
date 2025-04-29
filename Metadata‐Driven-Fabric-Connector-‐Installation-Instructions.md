@@ -12,39 +12,40 @@ Provide your connection details for Khoros Community APIs, Salesforce, and any o
 The metadata-driven framework allows you to add new data sources easily without requiring changes to the underlying ETL logic. Through the metadata interface, users can configure extraction rules, transformation settings, and data mapping for new sources dynamically.
 
 Metadata-Driven Fabric Connector Includes the Following Sample Reports
-# 1. Community Summary
+# 1. Community Overview
 Provides a high-level view of the Khoros Community, including:
 
 Total number of users
 
-New user registrations (last 30 days)
-
 Total boards and categories
 
-Top-level community health metrics
+Community sentiment and spam %
 
-# 2. Content Insights
-Offers detailed analytics on community interactions such as:
-
-Total topics created
-
-Replies posted
-
-Solutions accepted
-
-Likes received over the last 30 days
-
-# 3. User Engagement
+# 2. Member Details
 Tracks user activity and contribution, highlighting:
 
 Most active users
 
-New contributors
+Top contributors
 
-Engagement rates and activity trends
+Active Users (MAU, WAU, DAU) and activity trends
 
-# 4. Salesforce Sales Metrics
-If integrated, provides Salesforce CRM insights including:
+# 3. Content Details
+Offers detailed analytics on community interactions such as:
+
+Total threads, replies
+
+Initial response and solution rate
+
+Engagement %
+
+Kudos received
+
+# 4. Customer Journey
+Provides customer level journey from the registration to till dates also if integrated, provides Salesforce CRM insights including:
+Customer Account Name
+Total orders
+Order amount
 
 
 ### Conclusion
