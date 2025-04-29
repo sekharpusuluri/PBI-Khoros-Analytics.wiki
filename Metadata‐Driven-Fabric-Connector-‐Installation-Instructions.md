@@ -1,6 +1,6 @@
 Metadata-Driven Fabric Connector is a Power BI solution designed for organizations leveraging Microsoft Fabric to quickly integrate, transform, and analyze data from Khoro's Community, Salesforce, and other key data sources.
 
-This application provides a pre-designed Power BI reporting solution based on a Medallion Architecture, delivering immediate insights across your community engagement, CRM activities, and operational metrics. Upon installation, the reports will be deployed directly into your Power BI Service workspace.
+This application provides a pre-designed Power BI reporting solution based on a Community Data, delivering immediate insights across your community engagement, CRM activities, and operational metrics. Upon installation, the reports will be deployed directly into your Power BI Service workspace.
 
 After publishing the app, users can view, modify visualizations, export summarized data, and connect externally to the dataset for additional advanced analytics and reporting.
 
