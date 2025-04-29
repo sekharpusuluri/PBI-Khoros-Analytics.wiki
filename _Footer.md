@@ -1,1 +1,1 @@
-Contact us at PowerBI@italentdigital.com, if you have any questions or comments.
+Contact us at powerbi@itdtech.com, if you have any questions or comments.
