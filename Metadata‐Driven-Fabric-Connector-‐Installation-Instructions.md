@@ -5,15 +5,11 @@ This application provides a pre-designed Power BI reporting solution based on a 
 After publishing the app, users can view, modify visualizations, export summarized data, and connect externally to the dataset for additional advanced analytics and reporting.
 
 ### Connect Your Data
-Connecting and exploring your data is simple and intuitive:
-
-Select "Connect your data" within the app.
+Connecting and exploring your data is straightforward, click on "Connect your data" from the app, and provide your lakehouse connection details to connect to your data. Also, you can connect to additional data sources if you have any for other analytics and insights.
 
 Provide your connection details for Khoros Community APIs, Salesforce, and any other configured data sources.
 
-The metadata-driven framework allows you to add new data sources easily without requiring changes to the underlying ETL logic.
-
-Through the metadata interface, users can configure extraction rules, transformation settings, and data mapping for new sources dynamically.
+The metadata-driven framework allows you to add new data sources easily without requiring changes to the underlying ETL logic. Through the metadata interface, users can configure extraction rules, transformation settings, and data mapping for new sources dynamically.
 
 Metadata-Driven Fabric Connector Includes the Following Sample Reports
 # 1. Community Summary
