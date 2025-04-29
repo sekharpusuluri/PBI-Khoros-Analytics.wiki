@@ -53,4 +53,4 @@ The Metadata-Driven Microsoft Fabric and Khoro's Connector enables organizations
 
 Our solution is scalable, flexible, and future-proof, allowing teams to unlock powerful business insights rapidly without complex development cycles.
 
-For customizations, enhancements, or building end-to-end enterprise-grade analytics platforms using Microsoft Fabric and other leading technologies, please visit our [BI and data analytics](https://www.itdtech.com/data-analytics-consulting) or contact our BI & Data Engineering practice for more information.
+For customizations, enhancements, or building end-to-end enterprise-grade analytics platforms using Microsoft Fabric and other leading technologies, please visit our [BI and data analytics](https://www.itdtech.com/data-analytics-consulting) or contact our [BI and Data Engineering](mailto:powerbi@itdtech.com)  practice for more information.
